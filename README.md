@@ -1,4 +1,7 @@
 # Introduction-to-Artificial-Intelligence
+
+![License: MIT](https://img.shields.io/badge/License-MIT-1f6feb?style=flat-square)
+
 Introductory labs and materials for artificial intelligence.
 
 ## Why this exists
